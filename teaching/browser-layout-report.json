@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-30",
+  "type": "actual in-app browser rendering through loopback HTTP",
+  "indexSha256": "7c302cfd2ef8de37a2a325287c3204670a8750c658f64d47ac4bbd617a9a7936",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 900,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  ],
+  "geometryChecks": 30,
+  "outerDisplay": "block on all 30 checks",
+  "verticalOrderPassed": true,
+  "documentHorizontalOverflow": false,
+  "minimumSourceClearanceAboveDockAtScrollEndPx": 57.71870422363281,
+  "intendedInternalHorizontalScroll": [
+    {
+      "page": 13,
+      "viewportWidth": 390,
+      "component": "comparison table inside .table-wrap; document width stays within viewport"
+    }
+  ],
+  "visualReview": "Screenshots spot-checked at both sizes, including the priority layouts; geometry measured on all pages. Not physical-device testing.",
+  "interactionChecks": [
+    "Previous button and left arrow: page 15 to 14 to 13, counter/progress synchronized",
+    "Chapter dialog opens and jumps from page 13 to page 2, then closes",
+    "Dictionary switches from 福 to 康 and shows checked definition/rule",
+    "Three correct quiz choices produce 3/3 with explanations",
+    "S06 link opens reader in another tab, document sources/originals/S06.md and anchor S06-P090 exist"
+  ],
+  "consoleErrors": [],
+  "notTested": [
+    "Physical phones and tablets",
+    "Other browser engines",
+    "Fullscreen entry/exit and permission refusal",
+    "Reader learning outcomes",
+    "Remote deployment"
+  ],
+  "previewStoppedAfterTesting": true
+}
